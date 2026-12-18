@@ -1,0 +1,316 @@
+/* Main Page */
+.submit-page {
+  min-height: 100vh;
+  padding: 25px 5%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #063b73,
+    #087eaa,
+    #13b8b0
+  );
+  background-attachment: fixed;
+  box-sizing: border-box;
+}
+
+/* Header */
+.submit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.submit-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.submit-brand-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #00b8d4, #087eaa);
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 27px;
+}
+
+.submit-brand h2 {
+  margin: 0;
+  color: white;
+  font-size: 23px;
+}
+
+.submit-brand p {
+  margin: 4px 0 0;
+  color: #d0edf1;
+  font-size: 12px;
+}
+
+/* Back Dashboard Button */
+.back-dashboard {
+  padding: 12px 20px;
+  background: white;
+  color: #087eaa;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-dashboard:hover {
+  background: #dff8f8;
+  transform: translateY(-2px);
+}
+
+/* Banner */
+.submit-banner {
+  padding: 38px;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    #079eb6,
+    #075477
+  );
+  color: white;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.submit-banner span {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #c8f5f4;
+}
+
+.submit-banner h1 {
+  font-size: 32px;
+  margin: 18px 0 10px;
+}
+
+.submit-banner p {
+  font-size: 15px;
+  color: #e1f5f5;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Form Card */
+/* Colorful Form Card */
+.submit-form-card {
+  background: linear-gradient(
+    135deg,
+    #e0f7fa,
+    #d1f0f5,
+    #b8e8ed
+  );
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Form Heading */
+.form-heading {
+  border-bottom: 1px solid #e5edf1;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+
+.form-heading h2 {
+  color: #17465c;
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.form-heading p {
+  color: #82949d;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Form Layout */
+.submit-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Labels */
+.form-group label {
+  color: #29465b;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d7e3e9;
+  border-radius: 9px;
+  background: #f9fcfd;
+  color: #29465b;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #079eb6;
+  box-shadow: 0 0 0 3px rgba(7, 158, 182, 0.12);
+  background: white;
+}
+
+/* Textarea */
+.form-group textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+/* File Upload */
+.form-group input[type="file"] {
+  cursor: pointer;
+}
+
+/* Action Buttons */
+.submit-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.cancel-btn,
+.submit-btn {
+  padding: 14px 25px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Cancel */
+.cancel-btn {
+  background: white;
+  color: #526b79;
+  border: 1px solid #cbd9df;
+}
+
+.cancel-btn:hover {
+  background: #edf4f6;
+}
+
+/* Submit */
+.submit-btn {
+  background: linear-gradient(
+    135deg,
+    #087eaa,
+    #13b8b0
+  );
+  color: white;
+  border: none;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #063b73,
+    #087eaa
+  );
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(8, 126, 170, 0.25);
+}
+
+/* Footer */
+.submit-footer {
+  text-align: center;
+  color: #d7f0f1;
+  font-size: 12px;
+  padding: 25px 0 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .submit-page {
+    padding: 18px;
+  }
+
+  .submit-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .submit-banner {
+    padding: 25px;
+  }
+
+  .submit-banner h1 {
+    font-size: 25px;
+  }
+
+  .submit-form-card {
+    padding: 22px;
+  }
+
+  .submit-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group.full-width,
+  .submit-actions {
+    grid-column: 1;
+  }
+
+  .submit-actions {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .submit-btn {
+    width: 100%;
+  }
+  
+}
+
+/* Input Field Colors */
+.submit-form-card .form-group input,
+.submit-form-card .form-group select,
+.submit-form-card .form-group textarea {
+  background-color: #c9edf2 !important;
+  border: 1px solid #75cbd5;
+  border-radius: 10px;
+  color: #063b73;
+}
+
+/* When clicking inside fields */
+.submit-form-card .form-group input:focus,
+.submit-form-card .form-group select:focus,
+.submit-form-card .form-group textarea:focus {
+  background-color: #b3e5ed !important;
+  border: 2px solid #087eaa;
+  outline: none;
+  box-shadow: 0 0 8px rgba(8, 126, 170, 0.25);
+}
