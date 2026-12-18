@@ -8,3 +8,6 @@
 ## About
 
 Water Management System
+## Team Contribution
+
+Mubeen Shaik – Project documentation and development.
